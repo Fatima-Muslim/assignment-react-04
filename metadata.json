@@ -1,0 +1,6 @@
+{
+  "name": "BEXON Corporate Advisory",
+  "description": "BEXON — Modern corporate business strategy, financial advisory, and enterprise transformation consultancy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

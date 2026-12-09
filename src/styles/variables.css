@@ -1,0 +1,54 @@
+/* ==========================================================================
+   BEXON Corporate Design Tokens (CSS3 Variables)
+   Unique Brand Identity: Light Pink (#F9E3ED) + Light Sea Green (#DDF2E9)
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --color-primary: #F9E3ED;           /* Light Pink: selected states, highlights, icons */
+  --color-primary-hover: #F2D2E1;     /* Subtle soft pink hover */
+  --color-primary-border: #E8C4D5;    /* Soft pink hairline border */
+
+  --color-secondary: #DDF2E9;         /* Light Sea Green: alternate sections, badges, decor */
+  --color-secondary-hover: #CCE8DC;   /* Subtle sea green hover */
+  --color-secondary-border: #BCE0D0;  /* Soft sea green hairline border */
+
+  --color-white: #FFFFFF;
+  --color-bg-soft: #FAF8FA;
+  --color-text: #30343B;
+  --color-text-muted: #777777;
+  --color-text-subtle: #5A5F68;
+
+  /* Structural Borders & Surfaces */
+  --border-hairline: rgba(48, 52, 59, 0.09);
+  --border-medium: rgba(48, 52, 59, 0.16);
+  --surface-overlay: rgba(255, 255, 255, 0.92);
+
+  /* Elevation */
+  --shadow-sm: 0 4px 16px rgba(48, 52, 59, 0.04);
+  --shadow-md: 0 12px 32px rgba(48, 52, 59, 0.07);
+  --shadow-lg: 0 24px 48px rgba(48, 52, 59, 0.09);
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --container-gutter: 24px;
+  --section-pad-y: 96px;
+  --section-pad-y-sm: 64px;
+  --header-height: 82px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 180ms var(--ease-out-expo);
+  --transition-base: 280ms var(--ease-out-expo);
+  --transition-slow: 450ms var(--ease-out-expo);
+}

@@ -1,0 +1,138 @@
+/* ==========================================================================
+   BEXON Responsive Breakpoints & Reduced Motion Support
+   ========================================================================== */
+
+@media (max-width: 1140px) {
+  .partners-logos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-4,
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .details-layout {
+    grid-template-columns: 1fr 300px;
+    gap: 32px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  :root {
+    --section-pad-y: 72px;
+    --header-height: 74px;
+  }
+
+  .main-nav {
+    display: none;
+  }
+
+  .header-contact-btn {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .why-grid,
+  .details-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .details-sidebar {
+    position: static;
+  }
+
+  .hero-image-frame {
+    min-height: 360px;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonial-track {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-box {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px 32px;
+  }
+}
+
+@media (max-width: 680px) {
+  :root {
+    --section-pad-y: 56px;
+    --container-gutter: 18px;
+    --header-height: 68px;
+  }
+
+  .section-header-split {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .stats-grid,
+  .about-pillars,
+  .why-visual-stack,
+  .form-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-field.full-span {
+    grid-column: span 1;
+  }
+
+  .hero-metrics-strip {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .hero-caption-card {
+    position: static;
+    margin: 12px;
+  }
+
+  .partners-logos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-newsletter-form {
+    flex-direction: column;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
